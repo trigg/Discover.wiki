@@ -1,6 +1,6 @@
 ## Wlroots
 
-Compositors based on wlroots should have LayerShell functionality, allowing Discover to *Just Work*TM
+Compositors based on wlroots should have LayerShell functionality, allowing Discover to *Just Work*<sup>TM</sup>
 
 ## Wayland
 
