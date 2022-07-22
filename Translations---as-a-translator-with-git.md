@@ -1,17 +1,14 @@
 This guide is in sections. Not all of them are needed, depending on the state. If instructions here are unclear please ask in our [Discord server](https://discord.gg/jRKWMuDy5V).
 
-To contribute using an IDE and git:
- - [#preparing-development-environment](Preparing development environment)
- - (Optionally) [#adding-a-language](Adding a Language)
- - [#update-translation-keys](Update translation keys)
- - [#changing-translation-string](Changing translation string)
- - [#commit-changes](Commit changes)
- - [#start-pull-request](Start pull request)
+Steps:
+- Preparing development environment
+- (Optionally) Adding a Language
+- Update translation keys
+- Changing translation string
+- Commit changes
+- Start pull request
 
-alternatively you can contribute translation using Github website directly
- - If the language file you need doesn't exist yet, ask us or submit a bug report to add a blank translation file
- - [#go-directly-to-source-file](Go directly to source file)
- - [#changing-translation-string](Changing translation string)
+alternatively you can contribute translation using [https://github.com/trigg/Discover/wiki/Translations---as-a-translator-with-github-edit](Github website directly)
 
 # Preparing development environment
 
@@ -47,7 +44,7 @@ run `./remake_base_pot.sh` which will check for any new translatable strings and
 
 After updating keys, the `default.po` of the language you wish to edit should have a bunch of key and value pairs listed through the text document.
 
-The top of the file has some header data, after which you will see lines starting with `msgid` followed by lines starting with `msgstr`. Leave the `msgid` as is and the `msgstr` directly afterwards is the translated string for that word or phrase.
+The top of the file has some header data, after which you will see lines starting with `msgid` followed by lines starting with `msgstr`. Leave the `msgid` as is and the `msgstr` directly afterwards should be changed to the translated string for that word or phrase.
 
 # Commit changes
 
@@ -56,7 +53,3 @@ After the file is saved, add the changes to git with `git add discover_overlay/l
 # Start pull request
 
 At this point, your github project page should show an option to start a `Pull Request` in which case go ahead and write a title for the request (along the lines of 'New translations for Welsh' or 'Fixes translations for Welsh') and submit it for review.
-
-# Go directly to source file
-
-On the [https://github.com/trigg/Discover/tree/master/discover_overlay/locales](Locales) source page select your language from the directories and select `default.po`. From here select the pen-shaped `Edit` button on the top right, alter in-browser as you see fit. Afterwards scroll to the bottom, write a description of the change and select `Create a new branch for this commit and start a pull request.` and then `Propose Changes`
