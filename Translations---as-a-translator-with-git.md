@@ -8,7 +8,7 @@ Steps:
 - Commit changes
 - Start pull request
 
-alternatively you can contribute translation using [https://github.com/trigg/Discover/wiki/Translations---as-a-translator-with-github-edit](Github website directly)
+alternatively you can contribute translation using [Github website directly](https://github.com/trigg/Discover/wiki/Translations---as-a-translator-with-github-edit)
 
 # Preparing development environment
 
