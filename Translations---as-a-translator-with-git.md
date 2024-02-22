@@ -36,7 +36,7 @@ touch discover_overlay/locales/cy/LC_MESSAGES/default.po
 
 # Update translation keys
 
-Grab a terminal and `cd` to the directory of the project, if you are not already there
+Grab a terminal and `cd` to the directory of the project, if you are not already there. 
 run `./remake_base_pot.sh` which will check for any new translatable strings and update all translations so they have any new keys
 
 
